@@ -5,7 +5,7 @@ Not long ago, AI experts predicted that Software Engineers would eventually be a
 <insert meme here>
 Now, the question is not when, but how much and to what degree our jobs will be replaced by AI.
 
-I've covered some of these topics in a past blog post, but as AI development has progressed, some ideas still apply while others need revision.
+I've covered some of these topics in a past blog post, but as AI development has progressed many more thoughts have come to mind, I've discussed this topic with many people, and tried to be as updated as possible with the latest news so this is an updated and more comprehensive version of my thoughts on this topic.
 
 ## The State of Software Engineering Automation
 
@@ -36,6 +36,8 @@ It is widely known that some organizations like educational institutions (see [h
 - Don't over-specialize: Unless you want to become an expert in one single technology, over-specializing is probably not the best option since AI would likely beat you in all ways. "“In a wicked world, relying upon experience from a single domain is not only limiting, it can be disastrous.” - [David Epstein](https://www.goodreads.com/book/show/41795733-range)
 - Become a generalist: For me, this is the most viable option. Increasing your range of tools will make it very difficult for AI tools to replace you, since most will be made for solving specific problems. We've seen that existing models perform above average—sometimes better than most ordinary people on any topic you have in mind. However, only specialized AI tools are becoming the real threat to certain professions. This makes sense since most startups (not even OpenAI or other tech giants) don't have the scale to do everything perfectly. There will be different winners in each field or customer problem, therefore being a generalist is the way to go.
 - Become the master of the threats: By threats, I'm obviously referring to the AI tools. Learning and understanding these tools in detail will allow you to control those tools. You could become an in-demand developer if you become proficient with them. You don't have to become an AI scientist or similar. For example, I'm learning how to implement Langchain into existing code bases to solve complex problems that would otherwise have required very difficult algorithms, thus adding AI value to existing products.
+
+## Wrapping Up
 
 The days when software engineers were the untouchable professionals with the highest salaries and best perks are long gone. We will be impacted (we've already been) by AI. The bright side? Opportunists and people who were around only for the good salaries will be out, relieving the pressure for all those developers passionate about software, with incredible tools to make their job much easier and enjoyable. The downside is we'll probably earn less money for doing what we love. Who knows, maybe less competition from those quitters will prevent salaries from dropping too much? In my case, I wasn't part of that cohort with awesome salaries from 10 years ago, so I'm kind of used to having a decent wage while working on exciting things I love doing.
 
