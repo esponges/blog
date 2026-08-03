@@ -20,7 +20,7 @@ An article by Thorsten Ball gave me a clearer picture, with practical signs of w
 - Question the solution. Why was it chosen? What are the trade offs? Could it be done differently?
 - AI agents can now write a solution in minutes, and it is tempting to ship it without reading its output closely. That is the opposite of ownership. If you cannot explain what was built and why, you do not own it, an AI does.
 - Stay with the project after delivery. Make sure it keeps working for the people who use it.
-- Speak up when someone asks about your project. If you stay quiet, someone else becomes the expert instead of you. What's the point of owning the project when nobody knows you even exist? Being an introvert doe not excuse staying quiet.
+- Speak up when someone asks about your project. If you stay quiet, someone else becomes the expert instead of you. What's the point of owning the project when nobody knows you even exist? Being an introvert does not excuse staying quiet.
 
 None of this requires a title or seniority. It is a habit anyone can build, starting with the next project you're working on. 
 
